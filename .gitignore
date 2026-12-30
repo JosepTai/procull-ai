@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local demo / test shoots
+demo_shoot/
+demo_selected/
+*.xmp
+ai_cull_list.csv
+ai_cull_list.json
+mobile_review.html
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
